@@ -10,7 +10,7 @@ The application provides a clean and responsive interface for managing restauran
 
 ### 🏠 Home Page
 
-![Home Page](Screenshots/home.png)
+![Home Page](Screenshots/Home.png)
 
 ---
 
