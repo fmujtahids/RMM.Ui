@@ -1,16 +1,122 @@
-# React + Vite
+# 🍽️ Restaurant Menu Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack Restaurant Menu Management System built using **React**, **ASP.NET Core Web API**, **Entity Framework Core**, and **SQL Server**.
 
-Currently, two official plugins are available:
+The application provides a clean and responsive interface for managing restaurant menu items, including creating, viewing, updating, deleting, searching, and managing menu item images.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 UI Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🏠 Home Page
 
-## Expanding the ESLint configuration
+![Home Page](screenshots/home.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+### 🔐 Login Page
+
+![Login Page](screenshots/login.png)
+
+---
+
+### 📋 Menu Management
+
+![Menu Management](screenshots/menu-table.png)
+
+---
+
+### 👁️ Menu Item Details
+
+![Menu Item Details](screenshots/view-details.png)
+
+---
+
+# ✨ Features
+
+## 🔐 Authentication
+
+- User login
+- Authentication-ready application structure
+- Protected application pages
+
+## 🍽️ Menu Management
+
+- Create new menu items
+- View all menu items
+- View individual menu item details
+- Edit existing menu items
+- Delete menu items
+- Search menu items
+- Filter menu items
+
+## 🖼️ Image Management
+
+- Upload menu item images
+- JPG, JPEG, PNG and WEBP support
+- Maximum image size validation
+- Image preview before uploading
+- Automatically stores uploaded images
+- Replace existing image when updating
+- Keep existing image when no new image is selected
+- Delete associated image when menu item is deleted
+
+## 🎨 User Interface
+
+- Responsive Bootstrap design
+- Clean corporate-style interface
+- Responsive menu table
+- Menu item details page
+- Create/Edit form
+- Form validation
+- Loading indicators
+- Success messages
+- Error handling
+- Search functionality
+
+---
+
+# 🛠️ Technologies Used
+
+## Frontend
+
+- React
+- JavaScript
+- React Router
+- Bootstrap
+- Bootstrap Icons
+- Fetch API
+- Vite
+
+## Backend
+
+- C#
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- REST API
+- Repository Pattern
+- Clean Architecture
+
+---
+
+# 🏗️ Project Architecture
+
+The backend follows a Clean Architecture approach.
+
+```text
+RMM
+│
+├── RMM.API
+│   └── Controllers
+│
+├── RMM.Application
+│   ├── Interfaces
+│   └── Services
+│
+├── RMM.Core
+│   └── Entities
+│
+└── RMM.Infrastructure
+    ├── Data
+    └── Repositories
